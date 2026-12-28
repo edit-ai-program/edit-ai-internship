@@ -53,8 +53,7 @@ Please note we are developing a new website with an updated application portal.
 
 **Timeline:**
 <ul>
-  <li>3/15-4/22: interviews are conducted.</li>
-  <li>4/15: latest day to submit an application <strong>(Deadline extended)</strong> </li> 
+  <li>2/1: Latest day to submit an application (subject to change) </li> 
   <li>3/27: Early applicant decisions</li>
   <li>4/15-4/22: Final decisions</li>
   <li>4/15-6/15: Onboarding</li>
